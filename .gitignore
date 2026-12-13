@@ -1,0 +1,14 @@
+# Python 
+__pycache__/ 
+*.py[cod] 
+venv/ 
+.env 
+# Django 
+staticfiles/ 
+media/ 
+# Editors 
+.vscode/ 
+.idea/ 
+# Operating systems 
+.DS_Store 
+Thumbs.db 
